@@ -2,7 +2,6 @@ import csv
 import os
 from datetime import datetime
 
-
 nama_file_data = "transaksi.csv"
 kolom_csv = ["tanggal", "jenis", "kategori", "keterangan", "nominal"]
 
